@@ -24,9 +24,7 @@ function App() {
             <Route path="/Skills" element={<Skills/>}/>
             <Route path="/Projects" element={<Projects/>}/>
             <Route path="/Contact" element={<Contact/>}/>
-            
           </Routes>     
-          {/* <About/>    */}
         </div>
       
 

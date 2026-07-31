@@ -8,15 +8,15 @@ import { Link } from "react-router-dom";
 const Nav = () => {
     return(
         <>
-            <div className="flex flex-col justify-around items-center border md:flex-row md:px-5">
+            <div className="flex flex-col justify-around items-center md:flex-row md:px-5">
                         {/* logo */}
                         <div>
                             <img src={logo} alt="logo" className="w-40" />
                         </div>
             
                         {/* main navigation */}
-                        <nav className="w-full mb-3 md:mb-1 border">
-                            <ul className="border capitalize text-white flex flex-row justify-center md:justify-center md:gap-3 lg:gap-10">
+                        <nav className="w-full mb-3 md:mb-1">
+                            <ul className="capitalize text-white flex flex-row justify-center md:justify-center md:gap-3 lg:gap-10">
                                 <Link to="/"><li className="border border-transparent px-4 py-1 rounded-2xl hover:border-t-white hover:border-b-white transition-all duration-300 cursor-pointer">home</li></Link>
                                 <Link to="/About"><li className="border border-transparent px-4 py-1 rounded-2xl hover:border-t-white hover:border-b-white transition-all duration-300 cursor-pointer">about</li></Link>
                                 <Link to="/Skills"><li className="border border-transparent px-4 py-1 rounded-2xl hover:border-t-white hover:border-b-white transition-all duration-300 cursor-pointer">skills</li></Link>
